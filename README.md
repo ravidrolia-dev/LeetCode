@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/ravidrolia-dev/LeetCode/tree/master/0055-jump-game) |
 | [0198-house-robber](https://github.com/ravidrolia-dev/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ravidrolia-dev/LeetCode/tree/master/0509-fibonacci-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/ravidrolia-dev/LeetCode/tree/master/0260-single-number-iii) |
 | [0275-h-index-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/0275-h-index-ii) |
 | [0318-maximum-product-of-word-lengths](https://github.com/ravidrolia-dev/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ravidrolia-dev/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ravidrolia-dev/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -375,9 +377,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0112-path-sum) |
+| [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/1049-last-stone-weight-ii) |
@@ -387,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ravidrolia-dev/LeetCode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
