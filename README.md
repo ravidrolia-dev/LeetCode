@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/ravidrolia-dev/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/ravidrolia-dev/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1049-last-stone-weight-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/ravidrolia-dev/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/ravidrolia-dev/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [3693-climbing-stairs-ii](https://github.com/ravidrolia-dev/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Recursion
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravidrolia-dev/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ravidrolia-dev/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ravidrolia-dev/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1143-longest-common-subsequence](https://github.com/ravidrolia-dev/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1208-get-equal-substrings-within-budget](https://github.com/ravidrolia-dev/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1844-replace-all-digits-with-characters](https://github.com/ravidrolia-dev/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
@@ -395,4 +397,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ravidrolia-dev/LeetCode/tree/master/0322-coin-change) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ravidrolia-dev/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
